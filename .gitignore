@@ -7,3 +7,7 @@ backend/uploads/resumes/*.pdf
 docs/VIVA_PREPARATION.md
 docs/PROJECT_REPORT.md
 docs/TESTING_CHECKLIST.md
+docs/API_DOCUMENTATION.md
+docs/CareerOrbit.postman_collection.json
+docs/DATABASE_SCHEMA.md
+docs/DEPLOYMENT.md
