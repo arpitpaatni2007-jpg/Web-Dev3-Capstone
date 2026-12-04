@@ -2,3 +2,8 @@ node_modules
 .env
 dist
 backend/uploads/resumes/*.pdf
+
+# Internal study & draft docs
+docs/VIVA_PREPARATION.md
+docs/PROJECT_REPORT.md
+docs/TESTING_CHECKLIST.md
