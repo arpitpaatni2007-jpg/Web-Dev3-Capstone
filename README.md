@@ -28,3 +28,12 @@ A full-stack MERN web application connecting **Candidates**, **Employers**, and 
 1. Clone the repository and install dependencies in both `/backend` and `/frontend`.
 2. Copy `backend/.env.example` to `backend/.env` and `frontend/.env.example` to `frontend/.env`, then fill in your values.
 3. Run `npm run seed` inside `/backend` to populate demo data, then start both servers with `npm run dev`.
+
+## UI Preview
+| View | Preview |
+| :--- | :--- |
+| **Landing & Job Search** | ![Home](docs/screenshots/home.png) |
+| **Job Details & Eligibility** | ![Eligibility](docs/screenshots/job-details-eligibility.png) |
+| **Candidate Applications** | ![Applications](docs/screenshots/my-applications.png) |
+| **Employer Dashboard** | ![Recruiter](docs/screenshots/recruiter-dashboard.png) |
+| **Admin Dashboard** | ![Admin](docs/screenshots/admin-dashboard.png) |
