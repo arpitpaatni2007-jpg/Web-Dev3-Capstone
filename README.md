@@ -38,3 +38,4 @@ A full-stack MERN web application connecting **Candidates**, **Employers**, and 
 | **Employer Dashboard** | ![Recruiter](docs/screenshots/recruiter-dashboard.png) |
 | **Admin Dashboard** | ![Admin](docs/screenshots/admin-dashboard.png) |
 - **Capstone Report (PDF):** [View Final Report](docs/CareerOrbit_Capstone_Report.pdf)
+- **Full-Stack Walkthrough (YouTube):** [Watch Project Demo](https://www.youtube.com/watch?v=8AYrPWe93YU)
